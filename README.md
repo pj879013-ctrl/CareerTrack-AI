@@ -2,6 +2,13 @@
 # 💼 CareerTrack AI
 
 ### AI-Powered Job Application Tracker & Resume Intelligence Platform
+## 🌐 Live Demo
+
+🚀 **Try CareerTrack AI:** [Launch Live App](https://careertrack-ai-twuskt27vhydviardkqbbu.streamlit.app/
+)
+
+Explore the AI-powered career dashboard, resume analyzer,
+job matcher, and skill gap analysis.
 
 CareerTrack AI is a Python and Streamlit-based application designed to help users organize job applications, analyze resumes, compare resumes with job descriptions, and identify skill gaps.
 
